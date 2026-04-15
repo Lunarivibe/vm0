@@ -115,6 +115,12 @@ const VM0: ConnectorRef = {
   icon: "/assets/connectors/vm0.svg",
 };
 
+const PLAUSIBLE: ConnectorRef = {
+  id: "plausible",
+  label: "Plausible",
+  icon: "/assets/connectors/plausible.svg",
+};
+
 // ---------------------------------------------------------------------------
 // Full use cases
 // ---------------------------------------------------------------------------
@@ -591,16 +597,17 @@ export const USE_CASES: UseCase[] = [
     roles: ["product", "ops"],
     capability: "scheduled",
     model: "Claude 4 Sonnet",
-    connectors: [X_TWITTER, SLACK, NOTION],
+    connectors: [X_TWITTER, SLACK, NOTION, PLAUSIBLE],
     integrations: [
       { connector: X_TWITTER, required: true },
       { connector: SLACK, required: true },
       { connector: NOTION, required: true },
+      { connector: PLAUSIBLE, required: false },
     ],
     relatedSlugs: ["competitor-audit", "trending-topic-radar", "kol-cold-outreach"],
     stepCount: 3,
     nextActionCount: 3,
-    integrationCount: 3,
+    integrationCount: 4,
     tipCount: 3,
     promptVariantCount: 4,
     slackPreviewCount: 2,
