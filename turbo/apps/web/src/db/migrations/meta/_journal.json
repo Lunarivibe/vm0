@@ -1863,6 +1863,13 @@
       "when": 1776343534771,
       "tag": "0265_right_joseph",
       "breakpoints": true
+    },
+    {
+      "idx": 266,
+      "version": "7",
+      "when": 1776405464682,
+      "tag": "0266_slack_user_agent_preferences",
+      "breakpoints": true
     }
   ]
 }
